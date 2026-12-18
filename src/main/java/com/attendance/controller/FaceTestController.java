@@ -1,37 +1,3 @@
-// package com.attendance.controller;
-
-
-// import com.attendance.service.FaceEncryptionService;
-// import org.springframework.web.bind.annotation.GetMapping;
-// import org.springframework.web.bind.annotation.RequestMapping;
-// import org.springframework.web.bind.annotation.RestController;
-
-// import java.util.Map;
-
-// @RestController
-// @RequestMapping("/api/face-test")
-// public class FaceTestController {
-
-//     private final FaceEncryptionService faceEncryptionService;
-
-//     public FaceTestController(FaceEncryptionService faceEncryptionService) {
-//         this.faceEncryptionService = faceEncryptionService;
-//     }
-
-//     @GetMapping("/encryption")
-//     public Map<String, Object> testEncryption() {
-
-//         boolean result = faceEncryptionService.testEncryption();
-
-//         return Map.of(
-//                 "encryptionWorking", result,
-//                 "message", result
-//                         ? "Encryption and decryption successful"
-//                         : "Encryption test failed"
-//         );
-//     }
-// }
-
 package com.attendance.controller;
 
 import com.attendance.service.FaceEncryptionService;
